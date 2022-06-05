@@ -69,3 +69,15 @@ tree.search_pattern("na")
 ```shell
 [4, 2] # "na" is on position 2 and 4
 ```
+
+### Example of text search
+
+https://user-images.githubusercontent.com/59284695/172040783-3b3a59dd-5724-499b-b492-9cb7d7457717.mov
+
+### Example of autocomplete
+
+https://user-images.githubusercontent.com/59284695/172040839-a8b44f15-c17e-475d-bc3e-e7e006bb7068.mov
+
+The program consists of two parts:
+ - Backend (All logic of the project, including trees representation and server. All the code implemented with python, server runs using Flask)
+ - Frontend (Visualisation of the project. Implemented using react js.)

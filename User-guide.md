@@ -1,4 +1,4 @@
-## How to use our software? Here is a step-by-step user guide!
+## Here is a step-by-step user guide on how to use our software.
 
 ### Clone it from the repo
 ```shell

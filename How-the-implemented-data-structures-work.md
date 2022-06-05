@@ -1,6 +1,6 @@
 ## Implemented data structures
 
-In this project, we implemented two tree-type data structures - Prefix tree (a general form of Trie) and Suffix tree (compressed from of Trie)
+In this project, we implemented two tree-type data structures - Prefix tree (a general form of Trie) and Suffix tree (compressed from Trie)
 
 ### Prefix tree
 
@@ -60,7 +60,7 @@ root ->
 ```
 0 represents the end of a line.
 
-In fact, we do not store strings, but a pair of numbers, as was written above. This is just for visualization.
+We do not store strings, but a pair of numbers, as was written above. This is just for visualization.
 #### Search word in a tree
 ```python
 tree.search_pattern("na")
@@ -72,12 +72,12 @@ tree.search_pattern("na")
 
 ### Example of text search
 
-https://user-images.githubusercontent.com/59284695/172040783-3b3a59dd-5724-499b-b492-9cb7d7457717.mov
+https://user-images.githubusercontent.com/92806557/172048752-c8c71e1b-42c2-4e57-ba3f-229058115e92.mov
 
 ### Example of autocomplete
 
-https://user-images.githubusercontent.com/59284695/172040839-a8b44f15-c17e-475d-bc3e-e7e006bb7068.mov
+https://user-images.githubusercontent.com/92806557/172048841-c0e3570c-c9b8-49a4-9f89-1d763dbabff5.mov
 
 The program consists of two parts:
- - Backend (All logic of the project, including trees representation and server. All the code implemented with python, server runs using Flask)
+ - Backend (All logic of the project, including trees representation and server. All the code implemented with python, the server runs using Flask)
  - Frontend (Visualisation of the project. Implemented using react js.)

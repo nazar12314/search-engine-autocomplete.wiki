@@ -8,6 +8,3 @@ The purpose of this project is to study prefix and suffix trees. Our team provid
 
 ## What the project is about?
 Trie - a particular subset of data structures "tree," which is used to manipulate tapes. In this case, each vertex usually retains a separate symbol. The ribbons correspond to the sequence of vertices from leaf to root. In particular, subspecies trie suffix and prefix trees are widely used in search engines, autocomplete services, spell checking, etc.
-
-![example1](https://user-images.githubusercontent.com/92806557/172048668-2144fc34-9f75-4592-8b45-4d5b17d8a49b.jpg)
-![example2](https://user-images.githubusercontent.com/92806557/172048671-fa69f0a6-12d5-495b-a792-aae56c902799.jpg)

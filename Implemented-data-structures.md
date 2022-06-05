@@ -18,4 +18,4 @@
 * https://arxiv.org/abs/1809.02792
 * https://www.mdpi.com/1999-4893/2/3/1105/htm
 
-#### The main goal was to design a user-friendly and concise interface and test your application on a large amount of data. Compare the result with the available implementations (PostgreSQL, etc) and analyze.
+#### The main goal was to design a user-friendly and concise interface and test your application on a large amount of data, compare the result with the available implementations (PostgreSQL, etc) and analyze.
